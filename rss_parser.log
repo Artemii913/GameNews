@@ -10391,3 +10391,36 @@ Moved Temporarily
 2027-01-01 14:28:51,960 [INFO] Сохранено в /home/runner/work/GameNews/GameNews/podcasts.json
 2027-01-01 14:28:51,960 [INFO] Тексты для озвучки сохранены в /home/runner/work/GameNews/GameNews/texts/
 2027-01-01 14:28:51,960 [INFO] Готово!
+2027-01-02 12:59:03,752 [INFO] ==================================================
+2027-01-02 12:59:03,753 [INFO] GameNews RSS — Начало сбора новостей
+2027-01-02 12:59:03,753 [INFO] ==================================================
+2027-01-02 12:59:03,753 [INFO] 
+--- Категория: Турниры ---
+2027-01-02 12:59:03,753 [INFO] Загружаю RSS: Cyber.Sports.ru (https://cyber.sports.ru/rss/main.xml)
+2027-01-02 12:59:06,770 [WARNING] Ошибка парсинга Cyber.Sports.ru: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Moved Temporarily
+2027-01-02 12:59:06,770 [INFO] Загружаю RSS: GoHa.ru - Киберспорт (https://www.goha.ru/rss/:Киберспорт)
+2027-01-02 12:59:07,962 [INFO]   → GoHa.ru - Киберспорт: получено 10 новостей
+2027-01-02 12:59:07,963 [INFO]   Итого Турниры: 5 новостей
+2027-01-02 12:59:07,963 [INFO] 
+--- Категория: Релизы ---
+2027-01-02 12:59:07,963 [INFO] Загружаю RSS: StopGame - Новости (https://rss.stopgame.ru/rss_news.xml)
+2027-01-02 12:59:08,871 [INFO]   → StopGame - Новости: получено 10 новостей
+2027-01-02 12:59:08,871 [INFO] Загружаю RSS: GoHa.ru - Общее (https://www.goha.ru/rss/)
+2027-01-02 12:59:09,634 [WARNING] Ошибка парсинга GoHa.ru - Общее: <unknown>:207:2: mismatched tag
+2027-01-02 12:59:09,635 [INFO]   Итого Релизы: 5 новостей
+2027-01-02 12:59:09,635 [INFO] 
+--- Категория: Обзоры ---
+2027-01-02 12:59:09,635 [INFO] Загружаю RSS: StopGame - Обзоры (https://rss.stopgame.ru/rss_review.xml)
+2027-01-02 12:59:10,227 [INFO]   → StopGame - Обзоры: получено 10 новостей
+2027-01-02 12:59:10,227 [INFO] Загружаю RSS: StopGame - Превью (https://rss.stopgame.ru/rss_preview.xml)
+2027-01-02 12:59:11,059 [INFO]   → StopGame - Превью: получено 10 новостей
+2027-01-02 12:59:11,059 [INFO]   Итого Обзоры: 5 новостей
+2027-01-02 12:59:11,059 [INFO] 
+==================================================
+2027-01-02 12:59:11,059 [INFO] ИТОГО: 15 подкастов собрано
+2027-01-02 12:59:11,059 [INFO] ==================================================
+2027-01-02 12:59:11,060 [INFO] Сохранено в /home/runner/work/GameNews/GameNews/podcasts.json
+2027-01-02 12:59:11,061 [INFO] Тексты для озвучки сохранены в /home/runner/work/GameNews/GameNews/texts/
+2027-01-02 12:59:11,061 [INFO] Готово!
